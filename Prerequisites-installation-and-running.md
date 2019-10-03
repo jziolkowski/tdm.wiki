@@ -36,5 +36,5 @@ In terminal, cd into the directory of the application and simply do
 
 ## Windows
 
- 
+    (under construction) 
 
