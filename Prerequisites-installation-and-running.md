@@ -35,6 +35,16 @@ In terminal, cd into the directory of the application and simply do
     python3 tdm.py
 
 ## Windows
+You can run it from cmd.exe and issue this command:
 
-    (under construction) 
+    cd into the TDM directory
+    C:\<python3 path>\pythonw.exe tdm.py
 
+Another option is adding a shortcut to the desktop, pointing to 
+
+    C:\<python3 path>\pythonw.exe <path to TDM>
+
+If any of these paths contain spaces, you must enclose that path in " "
+
+Set the working directory to the directory where TDM is
+    
