@@ -10,31 +10,36 @@ Comes standard on Windows installs, on Linux you might need to install it separa
 
 ### 2. [PyQt5](https://pypi.org/project/PyQt5/), at least 5.12
 
-### Linux (including Raspberry Pi)
+#### Linux (including Raspberry Pi)
 Open a terminal of your choice and do:
 
     python3 -m pip install PyQt5
 
-### Windows:
+#### Windows:
 Run cmd.exe (Win+R, type cmd.exe, press ENTER). Here's why the installation path tip from above comes handy.
 
-    C:\<full path to python3 folder>\python.exe -m pip install 
+    C:\<full path to python3 folder>\python.exe -m pip install PyQt5
 
 This will install the Python bindings for QT, the GUI toolkit of TDM.
+### 3. [Paho-Mqtt](https://pypi.org/project/paho-mqtt/)
+Same as above:
 
-### 3. (Optional) PyQtWebEngine
+    <python executable> -m pip install paho-mqtt
+
+
+### 4. (Optional) PyQtWebEngine
 This package allows you to open Tasmota's WebUI directly inside TDM as a tab. Without it, the WebUI will open in your default Web browser. To install follow the instructions above but for this package:
 
-    <python executable> -m pip PyQtWebEngine
+    <python executable> -m pip install PyQtWebEngine
 
-### 4. Since TDM is not packaged on pypi (yet), you need to either clone it from GitHub, or download a ZIP file of the current version. In either case, to run TDM
+### 5. Since TDM is not packaged on pypi (yet), you need to either clone it from GitHub, or download a ZIP file of the current version. In either case, to run TDM
 
-## Linux
+#### Linux
 In terminal, cd into the directory of the application and simply do
     
     python3 tdm.py
 
-## Windows
+#### Windows
 You can run it from cmd.exe and issue this command:
 
     cd into the TDM directory
