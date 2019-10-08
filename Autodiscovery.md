@@ -4,6 +4,8 @@
 To use this feature, Topic must be a single word, ex. _sonoff_ and not a compound topic, ex. _bathroom/sonoff_.
 If you want/use granular, specific topics, add that to FullTopic instead.
 
+These patterns CANNOT include MQTT wildcards, like _#_ or _+_.
+
 TDM automatically discovers Tasmota devices which follow these [FullTopic](https://github.com/arendst/Sonoff-Tasmota/wiki/MQTT#mqtt-topic-definition)s:
 
 Tasmota default
