@@ -1,4 +1,3 @@
-## View mode customization
 TDM provides 5 default views: Home, Health, Firmware, Wifi and MQTT
 
 Currently there is no built-in editor for these (it's planned), but you can modify them to your preferences with minimal effort.
