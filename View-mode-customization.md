@@ -20,7 +20,7 @@ The columns displayed in each view are declared in [Views] section, using the sy
 
 **The keys and column names are case-sensitive**.
 
-The column names are exactly the same as these found in payloads of Tasmota commands like [Status <x>](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#Status) or [State](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#State). 
+The column names are exactly the same as these found in payloads of Tasmota commands like [Status \<x\>](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#Status) or [State](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#State). 
 
 _Pending fix:_ The response to _State_ command contains a sub-dictionary _Wifi_ which currently is "flattened", thus rewriting the value of the PWM command _Channel_ 
 
