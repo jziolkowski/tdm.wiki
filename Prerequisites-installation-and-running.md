@@ -1,5 +1,3 @@
-## TDM requires the following software to be installed on your computer:
-
 ### 1. [Python 3.5+](https://www.python.org/downloads/) (refer to installation instructions applicable to your operating system)
 
 NOTE for Windows users: 
