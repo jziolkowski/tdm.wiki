@@ -1,5 +1,3 @@
-## Autodiscovery process
-
 ### Important
 To use this feature, Topic must be a single word, ex. _sonoff_ and not a compound topic, ex. _bathroom/sonoff_.
 If you want/use granular, specific topics, add that to FullTopic instead.
