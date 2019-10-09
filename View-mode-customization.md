@@ -26,4 +26,4 @@ _Pending fix:_ The response to _State_ command contains a sub-dictionary _Wifi_ 
 
 Column "FriendlyName" is added internally as the first column.
 
-In case you break something, simply remove _view_order_ key and entire [Views] group; TDM will restore them to defaults.
+In case you break something, simply remove _view_order_ key and entire [Views] section; TDM will restore them to defaults.
