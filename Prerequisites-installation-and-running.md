@@ -1,4 +1,4 @@
-### 1. [Python 3.5+](https://www.python.org/downloads/) (refer to installation instructions applicable to your operating system)
+### 1. [Python 3.6+](https://www.python.org/downloads/) (refer to installation instructions applicable to your operating system)
 
 NOTE for Windows users: 
 Using the Python version available in the app store is NOT recommended. When installing Python, it is recommended to elevate your user privileges and install for everyone; this helps because Python is easily accessible on (usually) C:\Python3<x>, which makes it easier to use the terminal to install the required packages
