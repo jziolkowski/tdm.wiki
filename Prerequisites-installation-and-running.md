@@ -2,7 +2,7 @@
 If you're on Windows, simply get the standalone executable from the [releases](https://github.com/jziolkowski/tdm/releases) page
 
 ### Option 2
-`pip install tdmgr`
+`pip install tdmgr` then, after installation is done, simply do `tdmgr.py` in console
 
 ### Option 3
 Create a Python3.6+ venv, activate it, and clone the repo. Then, install the required packages:
