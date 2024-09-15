@@ -2,7 +2,7 @@
 To use this feature, Topic must be a single word, ex. _sonoff_ and not a compound topic, ex. _bathroom/sonoff_.
 If you want/use granular, specific topics, add that to FullTopic instead.
 
-These patterns CANNOT include MQTT wildcards, like _#_ or _+_.
+MQTT "+" wildcard is supported (and only this one)
 
 ***
 
@@ -21,6 +21,16 @@ The FullTopic pattern affects how the LWT topic is constructed and this in turn 
 ![image](https://user-images.githubusercontent.com/11555742/66068869-aa5de200-e54e-11e9-9c82-fe1da4325c4f.png)
 
 As the message says, the two default FullTopics are included, so you only need to add your customized ones.
+
+There are two way to do that:
+
+- if you want to support every custom fulltopic, you can simply replace the changing part in your fulltopic with `+`.
+
+For example, if you have devices with `bedroom/%prefix%/%topic%/`, `garage/%prefix%/%topic%/` and `kitchen/%prefix%/%topic%/`, 
+just add `+/%prefix%/%topic%/` in the dialog.
+
+- if you need granular control, you need to specifically add every pattern you want to listen for.
+
 To make sure they are added correctly, simply copy and paste the _entire_ FullTopic from your device config, found in WebUI in Configuration -> Configure MQTT, right by the Save button:
 
 ![image](https://user-images.githubusercontent.com/11555742/66069161-193b3b00-e54f-11e9-8ed6-f5ee28dd5ece.png)
